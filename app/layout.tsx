@@ -60,7 +60,7 @@ export const metadata: Metadata = {
   icons: {
     icon: `${siteUrl}/favicon.ico`,
     shortcut: `${siteUrl}/favicon.ico`,
-    apple: `${siteUrl}/logo.png`,
+    apple: `${siteUrl}/og-image.png`,
   },
   robots: {
     index: true,
