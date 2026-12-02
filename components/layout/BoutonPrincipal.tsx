@@ -1,0 +1,18 @@
+"use client"
+import { useRouter } from 'next/navigation'
+import { Button } from '../ui/button'
+
+export default function BoutonPrincipal(
+    {nom, lien} : {nom: string, lien: string}
+) {
+    const router = useRouter()
+
+    return (
+        <Button
+            onClick={() => router.push(lien)}
+            className={`px-5 py-3 h-10 font-semibold tracking-tight bg-blue-950 cursor-pointer group hover:bg-blue-800 duration-500 transition`}
+        >
+            {nom}
+        </Button>
+    )
+}
