@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     description: "Découvrez ElectroShop, votre destination pour les équipements électroniques. Smartphones, ordinateurs, tablettes et accessoires : trouvez les produits adaptés à vos besoins.",
     images: [
       {
-        url: 'og-image.png',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
         alt: "ElectroShop - Votre boutique électronique",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ElectroShop | Votre boutique électronique",
     description: "Découvrez notre sélection de produits électroniques et trouvez votre prochain équipement chez ElectroShop.",
-    images: ['og-image.png'],
+    images: ['/og-image.png'],
   },
   icons: {
     icon: 'favicon.ico',
