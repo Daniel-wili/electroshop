@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const siteUrl = `https://electroshop-website.vercel.app`;
+const siteUrl = "https://electroshop-website.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
