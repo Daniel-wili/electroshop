@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ElectroShop | Votre boutique électronique",
     description: "Découvrez notre sélection de produits électroniques et trouvez votre prochain équipement chez ElectroShop.",
-    images: ["/images/og-image.png"],
+    images: ["/og-image.png"],
   },
   icons: {
     icon: "/favicon.ico",
