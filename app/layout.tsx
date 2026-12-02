@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const siteUrl = "https://electroshop-website.vercel.app";
+const siteUrl = `https://electroshop-website.vercel.app`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     description: "Découvrez ElectroShop, votre destination pour les équipements électroniques. Smartphones, ordinateurs, tablettes et accessoires : trouvez les produits adaptés à vos besoins.",
     images: [
       {
-        url: `${siteUrl}/og-image.png`,
+        url: 'og-image.png',
         width: 1200,
         height: 630,
         alt: "ElectroShop - Votre boutique électronique",
@@ -55,12 +55,12 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ElectroShop | Votre boutique électronique",
     description: "Découvrez notre sélection de produits électroniques et trouvez votre prochain équipement chez ElectroShop.",
-    images: [`${siteUrl}/og-image.png`],
+    images: ['og-image.png'],
   },
   icons: {
-    icon: `${siteUrl}/favicon.ico`,
-    shortcut: `${siteUrl}/favicon.ico`,
-    apple: `${siteUrl}/logo.png`,
+    icon: 'favicon.ico',
+    shortcut: 'favicon.ico',
+    apple: '/logo.png',
   },
   robots: {
     index: true,
