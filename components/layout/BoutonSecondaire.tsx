@@ -11,7 +11,8 @@ export default function BoutonSecondaire(
     return (
         <Button
             onClick={() => router.push(lien)}
-            className={`px-5 py-3 h-10 font-semibold tracking-tight bg-yellow-500 cursor-pointer group hover:bg-yellow-800 duration-500 transition`}
+            className={`px-5 py-3 h-10 font-semibold tracking-tight cursor-pointer group hover:bg-blue-800 duration-500 transition hover:text-blue-50`}
+            variant={`secondary`}
         >
             {nom} <ArrowRight size={17} className='transition-transform duration-500 group-hover:translate-x-1'/>
         </Button>

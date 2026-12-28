@@ -1,7 +1,15 @@
-export type OrderStatus = "pending" | "confirmed" | "processing" | "shipped" | "delivered" | "cancelled";
+export type OrderStatus =
+  | "pending"
+  | "confirmed"
+  | "processing"
+  | "shipped"
+  | "delivered"
+  | "cancelled";
 
 export interface OrderItem {
   productId: string;
+  productName: string;
+  productImage: string;
   quantity: number;
   unitPrice: number;
 }

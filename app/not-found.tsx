@@ -2,6 +2,8 @@
 import { ArrowLeft, Home, SearchX } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useRouter } from "next/navigation";
+import BoutonPrincipal from "@/components/layout/BoutonPrincipal";
+import BoutonSecondaire from "@/components/layout/BoutonSecondaire";
 
 export default function NotFound() {
     const router = useRouter();
@@ -21,21 +23,10 @@ export default function NotFound() {
                 Oups ! La page que vous recherchez n'existe pas, a été déplacée ou n'est plus disponible.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
-                <Button 
-                    className="bg-yellow-500 text-slate-950 hover:bg-yellow-600 px-3 py-2 h-10 cursor-pointer transition duration-500"
-                    onClick={() => router.push('/')}    
-                >
-                    <Home className="mr-2 size-4" />
-                    Accueil
-                </Button>
-                <Button 
-                    variant="outline"
-                    className={` px-3 py-2 h-10 cursor-pointer transition duration-500`}
-                    onClick={() => router.push('/produits')}    
-                >
-                    <ArrowLeft className="mr-2 size-4" />
-                    Retour à la boutique
-                </Button>
+                <BoutonPrincipal
+                    nom="Retour à l'accueil"
+                    lien="/"
+                />
             </div>
         </div>
     );

@@ -1,88 +1,46 @@
 import type { Category } from "../types/category";
 
-export const categories: Category[] = [
+export const Categories: Category[] = [
   {
-    "id": "cat-001",
-    "name": "Smartphones",
-    "slug": "smartphones",
-    "image": "/images/categories/smartphones.webp",
-    "description": "Découvrez notre sélection de smartphones."
+    id: "cat-001",
+    name: "Smartphones",
+    slug: "smartphones",
+    image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=900&q=85",
+    description: "Découvrez notre sélection de smartphones.",
   },
   {
-    "id": "cat-002",
-    "name": "Tablettes",
-    "slug": "tablettes",
-    "image": "/images/categories/tablettes.webp",
-    "description": "Découvrez notre sélection de tablettes."
+    id: "cat-002",
+    name: "Ordinateurs",
+    slug: "ordinateurs",
+    image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85",
+    description: "Découvrez notre sélection de ordinateurs.",
   },
   {
-    "id": "cat-003",
-    "name": "Ordinateurs portables",
-    "slug": "ordinateurs-portables",
-    "image": "/images/categories/laptops.webp",
-    "description": "Découvrez notre sélection de ordinateurs portables."
+    id: "cat-003",
+    name: "Tablettes",
+    slug: "tablettes",
+    image: "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=85",
+    description: "Découvrez notre sélection de tablettes.",
   },
   {
-    "id": "cat-004",
-    "name": "Ordinateurs de bureau",
-    "slug": "ordinateurs-bureau",
-    "image": "/images/categories/desktops.webp",
-    "description": "Découvrez notre sélection de ordinateurs de bureau."
+    id: "cat-004",
+    name: "Audio",
+    slug: "audio",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85",
+    description: "Découvrez notre sélection de audio.",
   },
   {
-    "id": "cat-005",
-    "name": "Casques audio",
-    "slug": "casques-audio",
-    "image": "/images/categories/headphones.webp",
-    "description": "Découvrez notre sélection de casques audio."
+    id: "cat-005",
+    name: "Accessoires",
+    slug: "accessoires",
+    image: "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=85",
+    description: "Découvrez notre sélection de accessoires.",
   },
   {
-    "id": "cat-006",
-    "name": "Écouteurs Bluetooth",
-    "slug": "ecouteurs-bluetooth",
-    "image": "/images/categories/earbuds.webp",
-    "description": "Découvrez notre sélection de écouteurs bluetooth."
+    id: "cat-006",
+    name: "Gaming",
+    slug: "gaming",
+    image: "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=85",
+    description: "Découvrez notre sélection de gaming.",
   },
-  {
-    "id": "cat-007",
-    "name": "Montres connectées",
-    "slug": "montres-connectees",
-    "image": "/images/categories/smartwatches.webp",
-    "description": "Découvrez notre sélection de montres connectées."
-  },
-  {
-    "id": "cat-008",
-    "name": "Téléviseurs",
-    "slug": "televiseurs",
-    "image": "/images/categories/tvs.webp",
-    "description": "Découvrez notre sélection de téléviseurs."
-  },
-  {
-    "id": "cat-009",
-    "name": "Appareils photo",
-    "slug": "appareils-photo",
-    "image": "/images/categories/cameras.webp",
-    "description": "Découvrez notre sélection de appareils photo."
-  },
-  {
-    "id": "cat-010",
-    "name": "Accessoires informatiques",
-    "slug": "accessoires-informatiques",
-    "image": "/images/categories/computer-accessories.webp",
-    "description": "Découvrez notre sélection de accessoires informatiques."
-  },
-  {
-    "id": "cat-011",
-    "name": "Électroménager",
-    "slug": "electromenager",
-    "image": "/images/categories/appliances.webp",
-    "description": "Découvrez notre sélection de électroménager."
-  },
-  {
-    "id": "cat-012",
-    "name": "Consoles et gaming",
-    "slug": "consoles-gaming",
-    "image": "/images/categories/gaming.webp",
-    "description": "Découvrez notre sélection de consoles et gaming."
-  }
 ];

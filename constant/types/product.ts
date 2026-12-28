@@ -1,3 +1,5 @@
+export type categorieProduit = "Smartphones" | "Ordinateurs" | "Tablettes" | "Audio" | "Accessoires" | "Gaming";
+
 export interface Product {
   id: string;
   name: string;
@@ -7,7 +9,7 @@ export interface Product {
   oldPrice?: number;
   coverImage: string;
   images: string[];
-  category: string;
+  category: categorieProduit;
   brand: string;
   stock: number;
   featured: boolean;
